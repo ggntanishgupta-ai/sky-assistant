@@ -57,3 +57,12 @@ if ("SpeechRecognition" in window ||
       "Voice recognition is not supported in this browser.";
   });
 }
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("SKY offline support enabled"))
+      .catch(error => console.error("SKY service worker error:", error));
+  });
+}
+
