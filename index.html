@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#07122e"><meta name="description" content="SKY — your cross-device AI companion.">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/sky-mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/sky-mark.svg"><link rel="stylesheet" href="styles.css">
+  <title>SKY — Think • Plan • Act</title>
+</head>
+<body>
+  <div class="shell">
+    <header><div class="brand"><img src="assets/sky-mark.svg" alt="SKY mark"><span>SKY</span></div><span class="status"><i></i> Local preview</span></header>
+    <main>
+      <section class="hero">
+        <div class="orb-wrap" id="orb" aria-label="Animated SKY assistant emblem"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><img src="assets/sky-mark.svg" alt="Original blue SKY emblem" class="orb-logo"></div>
+        <p class="eyebrow">YOUR AI COMPANION</p><h1>Think. Plan. Act.</h1>
+        <p class="sub">One assistant experience for your phone and laptop.</p>
+        <div class="state" id="state">Ready when you are</div>
+      </section>
+      <section class="panel">
+        <label for="prompt">What would you like SKY to help with?</label>
+        <textarea id="prompt" rows="3" placeholder="Ask a question or describe a task..."></textarea>
+        <div class="actions"><button id="send">Send to SKY</button><button class="secondary" id="listen" type="button">Start listening</button></div>
+        <p class="hint">This starter is a visual and interaction preview. It does not yet connect to a live AI model or control your devices.</p>
+        <div id="reply" class="reply" aria-live="polite">Your requests will appear here.</div>
+      </section>
+      <section class="features"><article><b>01</b><span>Shared experience</span><small>Phone + Windows</small></article><article><b>02</b><span>Visual intelligence</span><small>Planned feature</small></article><article><b>03</b><span>Safe automation</span><small>Confirmation first</small></article></section>
+    </main>
+    <footer>SKY is an independent project. Not affiliated with or endorsed by OpenAI.</footer>
+  </div>
+  <script src="app.js"></script>
+</body></html>
