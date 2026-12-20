@@ -1,0 +1,20 @@
+
+{
+  "name": "SKY AI Assistant",
+  "short_name": "SKY",
+  "description": "Your cross-device AI companion",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07122e",
+  "theme_color": "#07122e",
+  "icons": [
+    {
+      "src": "assets/sky-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
